@@ -1,16 +1,25 @@
-## Hi there 👋
+# Olá, eu sou o Gustavo Henrique 👋
 
-<!--
-**Gusteckdev/GuSteckdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas  
+💻 Desenvolvedor em formação (Front-end & Back-end)  
+🚀 Em evolução para me tornar Fullstack Developer  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologias em aprendizado
+- HTML
+- CSS
+- JavaScript
+- SQL
+
+---
+
+## 🎯 Objetivo
+Construir projetos práticos, fortalecer minha base em desenvolvimento web e evoluir constantemente na área de tecnologia.
+
+---
+
+## 📌 Atualmente
+📚 Estudando fundamentos de programação  
+💡 Criando projetos práticos no GitHub  
+🔄 Evoluindo todos os dias
